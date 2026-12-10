@@ -2,7 +2,7 @@
 title: CS之梦
 published: 2025-11-23
 updated: 2026-11-23
-description: 原创视频	双身的ai连续部分
+description: 使用ai和实拍制作小视频
 tags:
   - 原创
   - Ai

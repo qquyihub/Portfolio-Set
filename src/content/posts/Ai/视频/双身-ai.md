@@ -2,13 +2,13 @@
 title: 双身-ai
 published: 2026-03-23
 updated: 2026-11-23
-description: 使用ai和实拍制作小视频
+description: 原创视频	双身的ai连续部分
 tags:
   - Ai
   - 原创
   - 横屏
 category: Ai视频
-slug: ai-cs
+slug: ai-ss
 series: Ai-视频
 seriesOrder: 2
 ---
